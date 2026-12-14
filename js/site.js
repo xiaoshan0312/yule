@@ -102,11 +102,13 @@ export function openWork(work) {
   const linksEl = mask.querySelector('.detail-links')
   if (linksEl) {
     const links = work.links || []
-    linksEl.innerHTML = links.map(l => `
+    linksEl.innerHTML = links.length
+      ? `<span class="detail-links-label">作品链接</span>` + links.map(l => `
       <a class="detail-link" href="${escapeHtml(l.url)}" target="_blank" rel="noopener noreferrer">
         ${escapeHtml(l.label)}<span aria-hidden="true">↗</span>
       </a>
     `).join('')
+      : ''
     linksEl.hidden = links.length === 0
   }
   mask.querySelector('.detail-chars').innerHTML = work.chars.map(c => `
