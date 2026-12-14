@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>游戏推荐 · galgame</title>
+  <meta name="description" content="galgame 作品与角色图鉴：夏日口袋、近月少女的礼仪、纸上的魔法使、樱之刻。">
+  <link rel="stylesheet" href="./less/site.css">
+</head>
+
+<body>
+  <header class="site-header">
+    <a class="brand" href="./index.html">
+      <span class="logo"></span>
+      <span class="name">游戏推荐<span class="site-sub">galgame 角色图鉴</span></span>
+    </a>
+    <nav class="site-nav">
+      <a href="./index.html" class="current">首页</a>
+      <a href="./works.html">作品库</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" aria-label="本周焦点">
+      <img id="heroImg" src="./images/fei.png" alt="" loading="eager">
+      <div class="hero-text">
+        <h1 id="heroName">月社妃</h1>
+        <p id="heroText">请把我当成过去，请把我当成回忆</p>
+        <span class="hero-work" id="heroWork">纸上的魔法使</span>
+      </div>
+      <div class="hero-thumbs" id="heroThumbs"></div>
+    </section>
+
+    <section class="section">
+      <div class="section-head">
+        <h2>本周推荐</h2>
+        <div class="toolbar">
+          <button class="btn" id="randomBtn" type="button">随机推荐</button>
+          <a class="btn" href="./works.html">全部作品 →</a>
+        </div>
+      </div>
+      <div class="tabs" id="workTabs" role="tablist"></div>
+      <div class="cards" id="workCards" style="margin-top: 22px;"></div>
+    </section>
+
+    <section class="section favorites-panel" id="favorites">
+      <div class="favorites-title">
+        <h2>我的收藏</h2>
+        <span class="favorites-count">0 部作品</span>
+      </div>
+      <div class="favorites-list">
+        <p class="empty-favorites">还没有收藏作品，点开作品详情后点角色上的「收藏」。</p>
+      </div>
+    </section>
+  </main>
+
+  <div class="mask" id="workMask">
+    <div class="modal detail">
+      <button class="close" type="button" aria-label="关闭详情">×</button>
+      <div class="detail-cover-wrap"><img class="detail-cover" src="" alt=""></div>
+      <div class="detail-body">
+        <span class="detail-label">作品档案</span>
+        <h2 class="detail-title"></h2>
+        <p class="detail-meta"></p>
+        <p class="detail-desc"></p>
+        <div class="detail-tags"></div>
+        <div class="detail-chars"></div>
+      </div>
+    </div>
+  </div>
+
+  <footer class="site-footer">
+    <span>致所有爱 galgame 的玩家 · © <span data-year></span></span>
+    <button class="to-top" type="button" onclick="window.scrollTo({top:0,behavior:'smooth'})">返回顶部 ↑</button>
+  </footer>
+
+  <script type="module" src="./js/home.js"></script>
+</body>
+
+</html>

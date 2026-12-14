@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>关于 · 游戏推荐</title>
+  <meta name="description" content="关于这个小站：galgame 作品与角色图鉴，纯前端手写。">
+  <link rel="stylesheet" href="./less/site.css">
+</head>
+
+<body>
+  <header class="site-header">
+    <a class="brand" href="./index.html">
+      <span class="logo"></span>
+      <span class="name">游戏推荐<span class="site-sub">galgame 角色图鉴</span></span>
+    </a>
+    <nav class="site-nav">
+      <a href="./index.html">首页</a>
+      <a href="./works.html">作品库</a>
+      <a href="./about.html" class="current">关于</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="section prose" style="margin-top: 20px;">
+      <h2>关于这个小站</h2>
+      <p>一个手写的 galgame 作品与角色图鉴：首页有轮播和本周推荐，作品库能搜索、按会社筛选、按年份排序，点开任何一部作品能看到角色和台词，喜欢的角色可以收藏，收藏会记在浏览器里。</p>
+
+      <div class="stat-row">
+        <div class="stat"><b id="statWorks">0</b><span>部作品</span></div>
+        <div class="stat"><b id="statChars">0</b><span>位角色</span></div>
+        <div class="stat"><b id="statFavs">0</b><span>位已收藏</span></div>
+      </div>
+
+      <h2>怎么做的</h2>
+      <ul>
+        <li>纯 HTML + CSS + 原生 JavaScript，没有框架，也没有打包工具，双击 <code>index.html</code> 就能看。</li>
+        <li>作品和角色的数据都在 <code>js/data.js</code> 里，加一部作品只需要往里加一段。</li>
+        <li>收藏存在 <code>localStorage</code>（键名 <code>yule-favorites</code>），换浏览器不会同步。</li>
+        <li>页面分三个：<code>index.html</code> 首页、<code>works.html</code> 作品库、<code>about.html</code> 关于。</li>
+      </ul>
+
+      <h2>图片与台词</h2>
+      <p>角色立绘、作品截图的版权都归原公司和画师所有，这里只做个人整理与展示。部分台词还是占位用的同一句，之后会逐条换成原文。</p>
+
+      <h2>更新记录</h2>
+      <ul>
+        <li>2026-12-14：拆成三个页面；数据抽到 <code>data.js</code>；作品库加入搜索、会社筛选和年份排序；作品详情弹窗加角色列表；图片全部懒加载。</li>
+        <li>2026-12-14：修好导航切页，补上搜索框和「随机推荐」。</li>
+      </ul>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <span>致所有爱 galgame 的玩家 · © <span data-year></span></span>
+    <button class="to-top" type="button" onclick="window.scrollTo({top:0,behavior:'smooth'})">返回顶部 ↑</button>
+  </footer>
+
+  <script src="./js/data.js"></script>
+  <script src="./js/site.js"></script>
+  <script>
+    document.getElementById('statWorks').textContent = WORKS.length
+    document.getElementById('statChars').textContent = WORKS.reduce((n, w) => n + w.chars.length, 0)
+    document.getElementById('statFavs').textContent = getFavs().length
+  </script>
+</body>
+
+</html>

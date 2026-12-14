@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>作品库 · 游戏推荐</title>
+  <meta name="description" content="全部 galgame 作品：按会社筛选、按年份排序，点开看作品档案和角色。">
+  <link rel="stylesheet" href="./less/site.css">
+</head>
+
+<body>
+  <header class="site-header">
+    <a class="brand" href="./index.html">
+      <span class="logo"></span>
+      <span class="name">游戏推荐<span class="site-sub">galgame 角色图鉴</span></span>
+    </a>
+    <nav class="site-nav">
+      <a href="./index.html">首页</a>
+      <a href="./works.html" class="current">作品库</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="section" style="margin-top: 20px;">
+      <div class="section-head">
+        <h2>作品库</h2>
+        <div class="toolbar">
+          <input id="searchInput" type="search" placeholder="搜作品、会社、角色…" aria-label="搜索作品">
+          <select id="sortSelect" aria-label="排序">
+            <option value="new">年份：新 → 旧</option>
+            <option value="old">年份：旧 → 新</option>
+            <option value="name">按名称</option>
+          </select>
+        </div>
+      </div>
+      <div class="chips" id="chips" style="margin-bottom: 20px;"></div>
+      <div class="cards" id="workGrid"></div>
+      <p class="empty-note" id="emptyNote" hidden>没有找到符合条件的作品，换个词试试。</p>
+    </section>
+
+    <section class="section favorites-panel" id="favorites">
+      <div class="favorites-title">
+        <h2>我的收藏</h2>
+        <span class="favorites-count">0 部作品</span>
+      </div>
+      <div class="favorites-list">
+        <p class="empty-favorites">还没有收藏作品，点开作品详情后点角色上的「收藏」。</p>
+      </div>
+    </section>
+  </main>
+
+  <div class="mask" id="workMask">
+    <div class="modal detail">
+      <button class="close" type="button" aria-label="关闭详情">×</button>
+      <div class="detail-cover-wrap"><img class="detail-cover" src="" alt=""></div>
+      <div class="detail-body">
+        <span class="detail-label">作品档案</span>
+        <h2 class="detail-title"></h2>
+        <p class="detail-meta"></p>
+        <p class="detail-desc"></p>
+        <div class="detail-tags"></div>
+        <div class="detail-chars"></div>
+      </div>
+    </div>
+  </div>
+
+  <footer class="site-footer">
+    <span>致所有爱 galgame 的玩家 · © <span data-year></span></span>
+    <button class="to-top" type="button" onclick="window.scrollTo({top:0,behavior:'smooth'})">返回顶部 ↑</button>
+  </footer>
+
+  <script type="module" src="./js/works.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,492 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>游戏推荐 · galgame</title>
+  <meta name="description" content="galgame 角色与作品推荐：月社妃、九岛鸥、鸣濑白羽、樱小路露娜……">
+  <link rel="stylesheet" href="./less/yule.css">
+</head>
+
+<body>
+  <div class="box">
+    <div class="right">
+      <div class="logo">
+
+      </div>
+      <div class="text">
+        游戏推荐
+      </div>
+    </div>
+    <div class="left">
+      <ul>
+        <li><a href="#"><i class="active" data-id="1">首页</i></a></li>
+        <li><a href="#"><i data-id="2">精美图片</i></a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="buuton">
+    <div class="form accordion boby">
+      <div class="team">
+        <img src=".//images/fei.png" alt="">
+      </div>
+      <div class="text">
+        <h3>月社妃</h3>
+        <p>请把我当成过去，请把我当成回忆</p>
+      </div>
+      <div class="pic">
+        <ul>
+          <li><a href="#"><img src=".//images/fei.png" alt="" data-id="0" class="hover" loading="lazy"></a></li>
+          <li><a href="#"><img src=".//images/ou.jpg" alt="" data-id="1" loading="lazy"></a></li>
+          <li><a href="#"><img src=".//images/lan.jpg" alt="" data-id="2" loading="lazy"></a></li>
+          <li><a href="#"><img src=".//images/luna.png" alt="" data-id="3" loading="lazy"></a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="boby   tupi ">
+      <div class="right">
+        <img src=".//images/liyang.png" alt="" loading="lazy">
+      </div>
+      <div class="left">
+        <ol>
+          <li><img src=".//images/xinling.png" alt="" loading="lazy"></li>
+          <li><img src=".//images/luna2.png" alt="" loading="lazy"></li>
+          <li><img src=".//images/baiyu.jpg" alt="" loading="lazy"></li>
+          <li><img src=".//images/zhenqin.png" alt="" loading="lazy"></li>
+        </ol>
+      </div>
+    </div>
+  </div>
+  <div class="food">
+    <div class="top">
+      <div class="left">
+        <h2>本周推荐</h2>
+      </div>
+      <div class="tools">
+        <input id="searchInput" type="search" placeholder="搜索角色或台词…" aria-label="搜索角色">
+        <button id="randomBtn" class="random-btn" type="button">随机推荐</button>
+      </div>
+      <div class="right">
+        <ul>
+          <li><a href="#" class="active" data-id="0">夏日口袋</a></li>
+          <li><a href="#" data-id="1">近月少女的礼仪</a></li>
+          <li><a href="#" data-id="2">纸上魔法师</a></li>
+          <li><a href="#" data-id="3">樱之刻</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="bottom">
+      <div class="pic">
+        <ul>
+          <!-- <li>
+            <a href="#"><img src=".//images/ou.jpg" data-id="" alt=""></a>
+            <h2>九岛鸥</h2>
+            <p>我将跨越七大洋去与你相见</p>
+          </li> -->
+          <!-- <li>
+            <a href="#"><img src=".//images/baiyu.jpg" data-id="" alt=""></a>
+
+          </li>
+          <li>
+            <a href="#"><img src=".//images/you.jpg" data-id="" alt=""></a>
+          </li>
+          <li>
+            <a href="#"><img src=".//images/ou1.jpg" data-id="" alt=""></a>
+          </li> -->
+        </ul>
+      </div>
+    </div>
+    <section class="favorites-panel">
+      <div class="favorites-title">
+        <h2>我的收藏</h2>
+        <span class="favorites-count">0 部作品</span>
+      </div>
+      <div class="favorites-list">
+        <p class="empty-favorites">还没有收藏作品，点击图片后即可收藏。</p>
+      </div>
+    </section>
+    <div class="mask">
+      <div class="modal">
+        <button class="close" type="button" aria-label="关闭详情">×</button>
+        <img src="./images/fei.png" alt="">
+        <div class="modal-content">
+          <span class="modal-label">角色档案</span>
+          <h2>近月少女的礼仪</h2>
+          <p>这是图片的详细介绍。</p>
+          <div class="modal-meta">
+            <span>视觉小说</span>
+            <span>本周推荐</span>
+          </div>
+          <button class="favorite" type="button">♡ 收藏图片</button>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="ping">
+    <div class="top">
+
+    </div>
+  </div>
+  <div class="last">
+    <div class="left">
+      <span>致所有爱galmame的玩家</span>
+    </div>
+    <div class="right">
+      <span>返回顶部</span>
+    </div>
+  </div>
+  <script>
+    const arr = [
+      {
+        name: '月社妃',
+        text: '请把我当成过去，请把我当成回忆',
+        pic: './/images/fei.png'
+      },
+      {
+        name: '鸥',
+        text: '我将跨越七大洋去与你相见',
+        pic: './/images/ou.jpg'
+      },
+      {
+        name: '蓝',
+        text: '只要你希望，那么不管发生什么事我都会把你留在身边',
+        pic: './/images/lan.jpg'
+      },
+      {
+        name: '露娜',
+        text: '一定还会再见的',
+        pic: './/images/luna.png'
+      }
+    ]
+    const arr1 = [
+      {
+        id: 1,
+        name: '九岛鸥',
+        text: '我将跨越七大洋去与你相见',
+        pic: './/images/ou.jpg'
+      },
+      {
+        id: 2,
+        name: '鸣濑白羽',
+        text: '请不要与我扯上关系',
+        pic: './/images/baiyu.jpg'
+      },
+
+      {
+        id: 3,
+        name: '紬文德斯',
+        text: '现在的时光绝对不是没有意义的',
+        pic: './/images/you.jpg'
+      },
+      {
+        id: 4,
+        name: '空门苍',
+        text: '一定还会再见的',
+        pic: './/images/cang.jpg'
+      }
+    ]
+    const arr2 = [
+      {
+        name: '樱小路露娜',
+        text: '一定还会再见的',
+        pic: './/images/luna3.png'
+      },
+      {
+        name: '樱小路露娜',
+        text: '一定还会再见的',
+        pic: './/images/luna2.png'
+      },
+      {
+        name: '樱小路露娜',
+        text: '一定还会再见的',
+        pic: './/images/luna1.jpg'
+      },
+      {
+        name: '樱小路露娜',
+        text: '一定还会再见的',
+        pic: './/images/luna.png'
+      }
+    ]
+    const arr3 = [
+      {
+        name: '月社妃',
+        text: '请把我当成过去，请把我当成回忆',
+        pic: './/images/fei.png'
+      },
+      {
+        name: '日向彼方',
+        text: '一定还会再见的',
+        pic: './/images/bifang.jpg'
+      },
+      {
+        name: '游行寺夜子',
+        text: '一定还会再见的',
+        pic: './/images/yezi.png'
+      },
+      {
+        name: '伏见理央',
+        text: '一定还会再见的',
+        pic: './/images/liyang.png'
+      }
+    ]
+    const arr4 = [
+      {
+        name: '御樱禀',
+        text: '请把我当成过去，请把我当成回忆',
+        pic: './/images/ling.png'
+      },
+      {
+        name: '鸟谷真琴',
+        text: '我将跨越七大洋去与你相见',
+        pic: './/images/zhenqin.png'
+      },
+      {
+        name: '蓝',
+        text: '只要你希望，那么不管发生什么事我都会把你留在身边',
+        pic: './/images/lan.jpg'
+      },
+      {
+        name: '本间心铃',
+        text: '一定还会再见的',
+        pic: './/images/xinling.png'
+      }
+    ]
+    const form = document.querySelector('.form')
+    const img = document.querySelector('.team img')
+    const imgs = document.querySelectorAll('.form .pic img')
+    const bottom = document.querySelector('.food .bottom')
+    imgs.forEach(item => {
+      item.addEventListener('click', e => {
+        e.preventDefault()
+        const hover = document.querySelector('.hover')
+        if (hover) {
+          document.querySelector('.hover').classList.remove('hover')
+        }
+        e.target.classList.add('hover')
+        const id = +e.target.dataset.id
+        img.src = arr[id].pic
+        document.querySelector('.text h3').innerHTML = arr[id].name
+        document.querySelector('.text p').innerHTML = arr[id].text
+      })
+    })
+    let i = 0
+    function autoPlay() {
+      i++
+      if (i > 3) {
+        i = 0
+      }
+      img.src = arr[i].pic
+      document.querySelector('.text h3').innerHTML = arr[i].name
+      document.querySelector('.text p').innerHTML = arr[i].text
+      imgs.forEach(item => item.classList.remove('hover'))
+      imgs[i].classList.add('hover')
+    }
+    let num = setInterval(autoPlay, 1500)
+    form.addEventListener('mouseover', () => {
+      clearInterval(num)
+    })
+    form.addEventListener('mouseout', () => {
+      clearInterval(num)
+      num = setInterval(autoPlay, 1500)
+    })
+    const body = document.querySelector('body')
+    body.addEventListener('click', e => {
+      if (e.target.tagName === 'I') {
+        e.preventDefault()
+        const active = document.querySelector('.box .left .active')
+        if (active) {
+          active.classList.remove('active')
+        }
+        e.target.classList.add('active')
+        const id1 = e.target.dataset.id
+        if (id1) {
+          const panels = document.querySelectorAll('.buuton .boby')
+          panels.forEach(panel => panel.classList.remove('accordion'))
+          const target = document.querySelector(`.buuton .boby:nth-child(${id1})`)
+          if (target) target.classList.add('accordion')
+        }
+      }
+    })
+
+    const right = document.querySelector('.food .top .right')
+    const cardLists = [arr1, arr2, arr3, arr4]
+    const searchInput = document.querySelector('#searchInput')
+    const randomBtn = document.querySelector('#randomBtn')
+    const tabLinks = right.querySelectorAll('a[data-id]')
+    let currentCards = cardLists[0]
+    let currentTab = 0
+
+    function switchTab(id) {
+      currentTab = id
+      tabLinks.forEach(a => a.classList.toggle('active', +a.dataset.id === id))
+      renderCards(cardLists[id])
+    }
+
+    right.addEventListener(('click'), e => {
+      e.preventDefault()
+      if (e.target.tagName === 'A') {
+        const id = +e.target.dataset.id
+        if (!isNaN(id)) switchTab(id)
+      }
+    })
+
+    function renderCards(data) {
+      currentCards = data
+      const ul = document.querySelector('.food .pic ul')
+      ul.innerHTML = ''
+      const q = (searchInput.value || '').trim().toLowerCase()
+      const list = q
+        ? data.filter(item => (item.name + item.text).toLowerCase().includes(q))
+        : data
+      if (list.length === 0) {
+        const li = document.createElement('li')
+        li.className = 'no-result'
+        li.textContent = `没有找到「${searchInput.value.trim()}」，换个词试试。`
+        ul.appendChild(li)
+        return
+      }
+      for (let i = 0; i < list.length; i++) {
+        const li = document.createElement('li')
+        li.innerHTML = `
+                        <img src="${list[i].pic}" data-id="${i}" alt="${list[i].name}" loading="lazy">
+                        <h2>${list[i].name}</h2>
+                        <p>${list[i].text}</p>
+                        `
+        ul.appendChild(li)
+      }
+    }
+    searchInput.addEventListener('input', () => renderCards(currentCards))
+    randomBtn.addEventListener('click', () => {
+      const t = Math.floor(Math.random() * cardLists.length)
+      searchInput.value = ''
+      switchTab(t)
+      const list = cardLists[t]
+      const pick = list[Math.floor(Math.random() * list.length)]
+      openModal(pick.pic, pick.name, pick.text)
+    })
+    renderCards(cardLists[0])
+    const mask = document.querySelector('.mask')
+    const Image = document.querySelector('.mask .modal img')
+    const modalTitle = document.querySelector('.mask .modal h2')
+    const modalText = document.querySelector('.mask .modal p')
+    const closeButton = document.querySelector('.mask .close')
+    const Button = document.querySelector('.mask .favorite')
+    const favoritesList = document.querySelector('.favorites-list')
+    const favoritesCount = document.querySelector('.favorites-count')
+    const favoriteStorageKey = 'yule-favorites'
+    let favorites = JSON.parse(localStorage.getItem(favoriteStorageKey) || '[]')
+    let currentFavorite = null
+
+    function updateFavoriteButton(image) {
+      const isSaved = favorites.some(item => item.image === image)
+      Button.classList.toggle('saved', isSaved)
+      Button.textContent = isSaved ? '♥ 已收藏' : '♡ 收藏图片'
+    }
+
+    function saveFavorites() {
+      localStorage.setItem(favoriteStorageKey, JSON.stringify(favorites))
+      renderFavorites()
+    }
+
+    function renderFavorites() {
+      favoritesCount.textContent = `${favorites.length} 部作品`
+      if (favorites.length === 0) {
+        favoritesList.innerHTML = '<p class="empty-favorites">还没有收藏作品，点击图片后即可收藏。</p>'
+        return
+      }
+
+      favoritesList.innerHTML = favorites.map(item => `
+        <article class="favorite-card" data-image="${item.image}">
+          <img src="${item.image}" alt="${item.title}" loading="lazy">
+          <div>
+            <h3>${item.title}</h3>
+            <p>${item.text}</p>
+          </div>
+          <button class="remove-favorite" type="button" aria-label="取消收藏">×</button>
+        </article>
+      `).join('')
+    }
+    function openModal(image, title, text) {
+      Image.src = image
+      modalTitle.textContent = title
+      modalText.textContent = text
+      currentFavorite = { image, title, text }
+      updateFavoriteButton(image)
+      mask.classList.add('show')
+    }
+    bottom.addEventListener('click', e => {
+      if (e.target.tagName !== 'IMG') {
+        return
+      }
+
+      const item = e.target.closest('li')
+      openModal(
+        e.target.src,
+        item.querySelector('h2').textContent,
+        item.querySelector('p').textContent
+      )
+    })
+    favoritesList.addEventListener('click', e => {
+      const card = e.target.closest('.favorite-card')
+      if (!card) {
+        return
+      }
+
+      const favorite = favorites.find(item => item.image === card.dataset.image)
+      if (!favorite) {
+        return
+      }
+
+      if (e.target.classList.contains('remove-favorite')) {
+        favorites = favorites.filter(item => item.image !== favorite.image)
+        saveFavorites()
+        if (currentFavorite && currentFavorite.image === favorite.image) {
+          updateFavoriteButton(favorite.image)
+        }
+        return
+      }
+
+      openModal(favorite.image, favorite.title, favorite.text)
+    })
+    closeButton.addEventListener('click', () => {
+      mask.classList.remove('show')
+    })
+
+    Button.addEventListener('click', () => {
+      if (!currentFavorite) {
+        return
+      }
+
+      const isSaved = favorites.some(item => item.image === currentFavorite.image)
+      if (isSaved) {
+        favorites = favorites.filter(item => item.image !== currentFavorite.image)
+      } else {
+        favorites.push(currentFavorite)
+      }
+      saveFavorites()
+      updateFavoriteButton(currentFavorite.image)
+    })
+    renderFavorites()
+    document.addEventListener('keydown', e => {
+      if (e.key === 'Escape') {
+        mask.classList.remove('show')
+      }
+    })
+
+    mask.addEventListener('click', e => {
+      if (e.target === mask) {
+        mask.classList.remove('show')
+      }
+    })
+    const backTop = document.querySelector('.last .right')
+    backTop.addEventListener('click', e => {
+      if (e.target.tagName === 'SPAN') {
+        document.documentElement.scrollTop = 0
+      }
+    })
+
+  </script>
+</body>
+
+</html>
