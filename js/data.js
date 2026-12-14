@@ -14,6 +14,10 @@ export const WORKS = [
     tags: ['恋爱', '夏日', '离岛'],
     cover: './images/cang.jpg',
     desc: '远离本岛的离岛上，一个捧着笔记本的少年与七位少女相遇的夏天。',
+    links: [
+      { label: '页面', url: 'https://www.touchgal.pro/57cfaca9' },
+      { label: 'Steam', url: 'https://store.steampowered.com/app/897220/Summer_Pockets/' }
+    ],
     chars: [
       { name: '九岛鸥', text: '我将跨越七大洋去与你相见', pic: './images/ou.jpg' },
       { name: '鸣濑白羽', text: '请不要与我扯上关系', pic: './images/baiyu.jpg' },
@@ -30,6 +34,10 @@ export const WORKS = [
     tags: ['女装', '学园', '日常'],
     cover: './images/luna3.png',
     desc: '女装少年大藏游星化名小仓朝日，进入服饰设计学院，侍奉樱小路露娜。',
+    links: [
+      { label: '页面', url: 'https://www.touchgal.pro/3faab6a4' },
+      { label: 'Steam', url: 'https://store.steampowered.com/app/1776970/' }
+    ],
     chars: [
       { name: '樱小路露娜', text: '一定还会再见的', pic: './images/luna.png' },
       { name: '樱小路露娜', text: '一定还会再见的', pic: './images/luna1.jpg' },
@@ -46,6 +54,10 @@ export const WORKS = [
     tags: ['魔法', '学园', '剧情'],
     cover: './images/fei.png',
     desc: '学园里流传着会自己书写故事的「书」，少女们的命运被书页左右。',
+    links: [
+      { label: '页面', url: 'https://www.touchgal.pro/856ee6ce' },
+      { label: 'Steam', url: 'https://store.steampowered.com/app/3771230/' }
+    ],
     chars: [
       { name: '月社妃', text: '请把我当成过去，请把我当成回忆', pic: './images/fei.png' },
       { name: '日向彼方', text: '一定还会再见的', pic: './images/bifang.jpg' },
@@ -62,6 +74,10 @@ export const WORKS = [
     tags: ['美术', '剧情', '续作'],
     cover: './images/ling.png',
     desc: '以天才画家为主角，承接《樱之诗》的后续篇章。',
+    links: [
+      { label: '页面', url: 'https://www.touchgal.pro/a02d905b' },
+      { label: '官网', url: 'https://www.makura-soft.com/sakuranotoki/' }
+    ],
     chars: [
       { name: '御樱禀', text: '请把我当成过去，请把我当成回忆', pic: './images/ling.png' },
       { name: '鸟谷真琴', text: '我将跨越七大洋去与你相见', pic: './images/zhenqin.png' },

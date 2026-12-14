@@ -99,6 +99,16 @@ export function openWork(work) {
   mask.querySelector('.detail-meta').textContent = `${work.year} · ${work.company} · ${work.en}`
   mask.querySelector('.detail-desc').textContent = work.desc
   mask.querySelector('.detail-tags').innerHTML = work.tags.map(t => `<span>${escapeHtml(t)}</span>`).join('')
+  const linksEl = mask.querySelector('.detail-links')
+  if (linksEl) {
+    const links = work.links || []
+    linksEl.innerHTML = links.map(l => `
+      <a class="detail-link" href="${escapeHtml(l.url)}" target="_blank" rel="noopener noreferrer">
+        ${escapeHtml(l.label)}<span aria-hidden="true">↗</span>
+      </a>
+    `).join('')
+    linksEl.hidden = links.length === 0
+  }
   mask.querySelector('.detail-chars').innerHTML = work.chars.map(c => `
     <div class="char-card">
       <img src="${escapeHtml(c.pic)}" alt="${escapeHtml(c.name)}" loading="lazy">

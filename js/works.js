@@ -37,24 +37,31 @@ function render() {
   if (mode === 'old') list = [...list].sort((a, b) => a.year - b.year)
   if (mode === 'name') list = [...list].sort((a, b) => a.title.localeCompare(b.title, 'zh'))
 
-  grid.innerHTML = list.map(w => `
-    <button class="card" type="button" data-id="${w.id}">
+  grid.innerHTML = list.map(w => {
+    const first = (w.links || [])[0]
+    return `
+    <article class="card" role="button" tabindex="0" data-id="${w.id}">
       <div class="thumb">
         <img src="${escapeHtml(w.cover)}" alt="${escapeHtml(w.title)}" loading="lazy">
         <span class="quote">${escapeHtml(w.chars[0].text)}</span>
       </div>
       <div class="body">
-        <h2>${escapeHtml(w.title)}</h2>
+        <h2>${escapeHtml(w.title)}${first ? `<a class="title-link" href="${escapeHtml(first.url)}" target="_blank" rel="noopener noreferrer" title="${escapeHtml(first.label)}">${escapeHtml(first.label)} ↗</a>` : ''}</h2>
         <p>${escapeHtml(w.desc)}</p>
         <div class="meta">${w.year} · ${escapeHtml(w.company)} · ${w.chars.length} 位角色</div>
       </div>
-    </button>
-  `).join('')
+    </article>
+  `}).join('')
   emptyNote.hidden = list.length > 0
   grid.querySelectorAll('.card').forEach(card => {
-    card.addEventListener('click', () => {
+    const open = e => {
+      if (e.target.closest('.title-link')) return
       const w = WORKS.find(x => x.id === card.dataset.id)
       if (w) openWork(w)
+    }
+    card.addEventListener('click', open)
+    card.addEventListener('keydown', e => {
+      if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); open(e) }
     })
   })
 }
